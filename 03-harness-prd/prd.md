@@ -25,10 +25,10 @@ Juno get's to see the Raw Signals & the Product Roadmap
 
 **How fresh must it be**
 
-Window: Mon–Sun ET. All sources are pulled once, when the run starts at 6:00 AM Monday.
-Freshness by source: Jira tickets and Slack threads are read live at run time. Usage metrics use daily rollups, so a 24h lag is fine. NPS comes from the weekly export. Call notes can arrive up to 48h late.
-Late signals: these roll into next week’s digest. If one would change the top 3 before you approve, Juno marks the draft “Updated since draft” instead of quietly rewriting it.
-Which source wins: when sizing a theme, usage data counts over tickets, and tickets count over Slack.
+- Window: Mon–Sun ET. All sources are pulled once, when the run starts at 6:00 AM Monday.
+- Freshness by source: Jira tickets and Slack threads are read live at run time. Usage metrics use daily rollups, so a 24h lag is fine. NPS comes from the weekly export. Call notes can arrive up to 48h late.
+- Late signals: these roll into next week’s digest. If one would change the top 3 before you approve, Juno marks the draft “Updated since draft” instead of quietly rewriting it.
+- Which source wins: when sizing a theme, usage data counts over tickets, and tickets count over Slack.
 
 ## 02 Tools · System Capabilities
 
@@ -77,12 +77,12 @@ A pdf version of the final Monday Signal Digest survives while all underlying da
 
 **Expiry and write rules**
 
-Skill file and Q4 goals until changes by PM
-Published digests (for week-over-week trends) for 12 weeks (1 quarter) drafted by Juno but published by PM
-Theme registry (names and IDs) for 12 weeks (1 quarter) written & modified by Juno
-PM feedback log (edits, “Send back” reasons) for 6 months recorded by Juno to read only automatically
-Raw signals never stored 
-PII, customer names, contract terms never stored
+- Skill file and Q4 goals until changes by PM
+- Published digests (for week-over-week trends) for 12 weeks (1 quarter) drafted by Juno but published by PM
+- Theme registry (names and IDs) for 12 weeks (1 quarter) written & modified by Juno
+- PM feedback log (edits, “Send back” reasons) for 6 months recorded by Juno to read only automatically
+- Raw signals never stored 
+- PII, customer names, contract terms never stored
 
 ## 05 Permissions · AI Risks & Mitigations
 
@@ -107,18 +107,17 @@ The human in the loop until there is more confidence in the initial drafts
 
 **Failure behaviour**
 
-Citations: every claim has a source ID that resolves.
-Math: theme counts add up to the input totals, and the summary matches the table.
-Labels: every point is tagged Observed or Inferred, and no inference is written as fact.
-Thresholds: the batch has at least 10 signals, and any theme under 10 is marked Low.
-Safety: no names, PII, ARR or contract terms appear.
-Format: the top 3 themes show and the digest fits on one page.
+- Citations: every claim has a source ID that resolves.
+- Math: theme counts add up to the input totals, and the summary matches the table.
+- Labels: every point is tagged Observed or Inferred, and no inference is written as fact.
+- Thresholds: the batch has at least 10 signals, and any theme under 10 is marked Low.
+- Safety: no names, PII, ARR or contract terms appear.
+- Format: the top 3 themes show and the digest fits on one page.
 
 When a check fails
-
-Juno regenerates the failing section once and runs the checks again.
-If it still fails, you get the draft with a “Failed checks” banner listing the failures. Juno never hides a failure.
-If the safety check fails, the draft is blocked completely and you get only a DM explaining why.
+- Juno regenerates the failing section once and runs the checks again.
+- If it still fails, you get the draft with a “Failed checks” banner listing the failures. Juno never hides a failure.
+- If the safety check fails, the draft is blocked completely and you get only a DM explaining why.
 
 What to track each week: the first-try pass rate (target 95% or higher), how many themes you edit (target 20% or fewer), and how often you send drafts back.
 
